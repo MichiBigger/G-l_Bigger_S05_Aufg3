@@ -73,3 +73,19 @@ if __name__ == "__main__":
     # - Residuum |F(h)| < 1e-3 erfüllt die Genauigkeitsanforderung aus Aufgabe 2.
     # - Gesuchte Höhe h ≈ 8.037174 m liegt in [0, 2R] = [0, 10].
     # - Vergleich: Ergebnis aus handschriftlicher Lösung: h ≈ 8.037 m.
+
+    
+    # Kurz-Kommentar: Schwierigkeiten beim Newton-/Sekanten-Verfahren
+
+    # – Man braucht f'(x). Die analytische Ableitung ist nicht immer verfügbar.
+    #   Numerische Ableitungen (Differenzenquotient) sind fehleranfällig.
+    # – Division durch 0 oder sehr kleine Ableitung:
+    #   Wenn f'(xₙ)=0 oder f(xₙ)=f(xₙ₋₁), wird der Schritt instabil.
+    # – Startwert-Sensitivität:
+    #   Ungünstige Startwerte können zu Divergenz führen oder falsche Nullstellen liefern.
+    # – Implementationsaufwand:
+    #   Pro Schritt zusätzliche (und evtl. teure) Ableitungs- bzw. Funktionswerte-Berechnung.
+    #   Siehe Vorlesungsfolien zu Newton, vereinfachtem Newton und Sekantenverfahren.
+
+
+    
